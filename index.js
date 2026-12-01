@@ -19,7 +19,8 @@ app.use(cors({
   origin: ["https://idea-sphere.vercel.app",
            "https://idea-sphere-dev.vercel.app",
            "http://localhost:3000",
-           "https://very-portfolio.vercel.app"],
+           "https://very-portfolio.vercel.app",
+           "https://very-portfolio-dev.vercel.app"],
 
   credentials: true,
   //~ allowedHeaders: ["Content-Type", "Authorization"]
